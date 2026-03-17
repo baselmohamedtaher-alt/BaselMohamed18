@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Basel Mohamed</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+color:white;
+}
+
+/* Navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:rgba(0,0,0,0.4);
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+}
+
+nav h1{
+color:#ff4ecd;
+font-size:28px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin:0 15px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-size:18px;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#00eaff;
+}
+
+/* hero */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h2{
+font-size:65px;
+background:linear-gradient(45deg,#ff4ecd,#00eaff);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero p{
+margin-top:20px;
+font-size:20px;
+max-width:600px;
+}
+
+.btn{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+border-radius:30px;
+background:linear-gradient(45deg,#ff4ecd,#00eaff);
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:.4s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+/* sections */
+
+.section{
+padding:120px 10%;
+text-align:center;
+}
+
+.section h2{
+font-size:40px;
+margin-bottom:20px;
+color:#00eaff;
+}
+
+/* cards */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+padding:30px;
+border-radius:20px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+}
+
+/* floating social buttons */
+
+.social-float{
+position:fixed;
+right:20px;
+bottom:20px;
+display:flex;
+flex-direction:column;
+gap:15px;
+z-index:999;
+}
+
+.social-float a{
+width:55px;
+height:55px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:26px;
+border-radius:50%;
+box-shadow:0 0 10px rgba(0,0,0,0.4);
+transition:.3s;
+text-decoration:none;
+}
+
+.social-float a:hover{
+transform:scale(1.15);
+}
+
+.whatsapp{
+background:#25D366;
+}
+
+.instagram{
+background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7);
+}
+
+.facebook{
+background:#1877F2;
+}
+
+/* footer */
+
+footer{
+background:#111;
+padding:40px;
+text-align:center;
+margin-top:80px;
+}
+
+footer p{
+margin:5px;
+color:#aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>Basel Mohamed</h1>
+
+<ul>
+<li><a href="#home">الرئيسية</a></li>
+<li><a href="#about">عن المطور</a></li>
+<li><a href="#services">الخدمات</a></li>
+</ul>
+
+</nav>
+
+<section class="hero" id="home">
+
+<h2>Basel Mohamed</h2>
+
+<p>
+مرحباً بك في الموقع الرسمي للمطور Basel Mohamed
+المتخصص في تصميم وتطوير المواقع الحديثة.
+</p>
+
+<button class="btn" onclick="document.getElementById('about').scrollIntoView()">
+اكتشف المزيد
+</button>
+
+</section>
+
+<section class="section" id="about">
+
+<h2>عن المطور</h2>
+
+<p>
+
+اسمي مطور مواقع ويب مهتم بصناعة تجارب رقمية حديثة وسهلة الاستخدام. بدأت اهتمامي بعالم البرمجة وتصميم المواقع منذ عدة سنوات، ومع الوقت أصبحت أركز على تطوير واجهات الويب وبناء مواقع سريعة ومتجاوبة تعمل بكفاءة على جميع الأجهزة.
+
+أحب العمل على تصميم المواقع العصرية التي تجمع بين الجمال والبساطة وسهولة الاستخدام. أهتم دائماً بالتفاصيل الصغيرة في التصميم لأنها هي التي تصنع الفرق في تجربة المستخدم. كما أسعى بشكل مستمر لتطوير مهاراتي وتعلم تقنيات جديدة في مجال تطوير الويب.
+
+خلال عملي على المشاريع المختلفة اكتسبت خبرة في بناء صفحات ويب تفاعلية باستخدام تقنيات الويب الحديثة مثل HTML وCSS وJavaScript، مع التركيز على الأداء والتنظيم الجيد للكود.
+
+هدفي دائماً هو تقديم مواقع احترافية تساعد الأشخاص أو المشاريع على الظهور بشكل مميز على الإنترنت، وتقديم تجربة استخدام مريحة وسريعة للزوار.
+
+إذا كنت تبحث عن تصميم موقع حديث أو تطوير واجهة ويب احترافية، يسعدني دائماً التواصل والعمل على مشاريع جديدة.
+</p>
+
+</section>
+
+<section class="section" id="services">
+
+<h2>الخدمات</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>تصميم مواقع</h3>
+<p>تصميم مواقع حديثة ومتجاوبة مع جميع الأجهزة.</p>
+</div>
+
+<div class="card">
+<h3>برمجة</h3>
+<p>برمجة مواقع قوية وسريعة.</p>
+</div>
+
+<div class="card">
+<h3>تطوير واجهات</h3>
+<p>إنشاء واجهات جميلة وسهلة الاستخدام.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>جميع الحقوق محفوظة 2026</p>
+<p>Developed by Basel</p>
+
+</footer>
+
+<!-- floating social buttons -->
+
+<div class="social-float">
+
+<a href="https://wa.me/201010928213" target="_blank" class="whatsapp">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<a href="https://www.instagram.com/_ba7el?igsh=Y3gzd2tidjd2Z25p" target="_blank" class="instagram">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://www.facebook.com/share/1G6PvSZUyv/" target="_blank" class="facebook">
+<i class="fab fa-facebook"></i>
+</a>
+
+</div>
+
+</body>
+</html>
